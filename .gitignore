@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/.github/
+!/.github/workflows/
+!/.github/workflows/refresh.yml
+!/README.md
+!/sources.py
+!/build.py
+!/channels.json
+!/hup.xml
+!/hup.xml.gz
+!/coverage.csv
+!/status.json
